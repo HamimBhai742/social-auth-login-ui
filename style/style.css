@@ -43,6 +43,10 @@
   color: rgb(72, 72, 240);
 }
 
+.forgotPassword {
+  text-align: center;
+}
+
 .create {
   background-color: rgb(7, 167, 7);
   color: white;
