@@ -1,8 +1,13 @@
 .title {
   font-size: 48px;
   font-weight: bold;
-  margin-top: 20px;
   color: blue;
+}
+
+.title1 {
+  font-size: 32px;
+  font-weight: extrabold;
+  color: rgb(12, 12, 12);
   text-align: center;
 }
 
@@ -12,6 +17,21 @@
   border-radius: 12px;
   width: 450px;
   box-shadow: 0 2px 5px gray;
+}
+
+.description {
+  font-size: 20px;
+  color: rgb(59, 58, 58);
+  margin-top: -30px;
+  margin-bottom: 20px;
+}
+
+.main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(235, 233, 233);
 }
 
 .loginButton {
@@ -56,6 +76,7 @@
   width: 50%;
   font-size: medium;
   font-weight: 700;
+  cursor: pointer;
 }
 
 .line {
